@@ -38,6 +38,8 @@ Carry is the biped multiplier. Quadrupeds get the system's usual half again on t
 
 One client setting, debug mode, which logs the extended tables and every reach lookup past Colossal to the console.
 
-Built and Vibed with AI.
+Built and Vibed with AI..and by vibed I mean Tried to vibe code it. I really did, but I got angry! Very Angry at the code! So angry I snapped and called it a crumb-bum! 
+
+And just salvaged it myself... Vibecoding, Verb, the act of giving oneself a stroke while trying to teach a moron on code.
 
 Hippity, Hoppity. My Magic Missiles go Stompity Stompity.
